@@ -37,7 +37,7 @@ class FailedLoginCompliance {
 			return;
 		}
 
-		$attempts = $this->userConfig->updateValueInt($uid, 'password_policy', 'failedLoginAttempts', 1);
+		$attempts = $this->userConfig->atomicIncrement($uid, 'password_policy', 'failedLoginAttempts', 1);
 		$allowedAttempts = $this->passwordPolicyConfig->getMaximumLoginAttempts();
 
 		if ($allowedAttempts === 0) {
