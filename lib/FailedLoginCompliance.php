@@ -8,9 +8,8 @@ declare(strict_types=1);
 
 namespace OCA\Password_Policy;
 
-use OCP\IConfig;
-use OCP\IUser;
 use OCP\Config\IUserConfig;
+use OCP\IUser;
 use OCP\IUserManager;
 use Psr\Log\LoggerInterface;
 
@@ -18,7 +17,6 @@ class FailedLoginCompliance {
 
 	public function __construct(
 		private IUserConfig $userConfig,
-		private IConfig $config,
 		private IUserManager $userManager,
 		private LoggerInterface $logger,
 		private PasswordPolicyConfig $passwordPolicyConfig,
@@ -37,7 +35,6 @@ class FailedLoginCompliance {
 			return;
 		}
 
-		$attempts = $this->userConfig->atomicIncrement($uid, 'password_policy', 'failedLoginAttempts', 1);
 		$allowedAttempts = $this->passwordPolicyConfig->getMaximumLoginAttempts();
 
 		if ($allowedAttempts === 0) {
@@ -45,6 +42,7 @@ class FailedLoginCompliance {
 			return;
 		}
 
+		$attempts = $this->userConfig->atomicIncrement($uid, 'password_policy', 'failedLoginAttempts', 1);
 		if ($attempts >= $allowedAttempts) {
 			$this->userConfig->setValueInt($uid, 'password_policy', 'failedLoginAttempts', 0);
 			$user->setEnabled(false);
@@ -58,13 +56,5 @@ class FailedLoginCompliance {
 
 	public function onSuccessfulLogin(IUser $user): void {
 		$this->userConfig->setValueInt($user->getUID(), 'password_policy', 'failedLoginAttempts', 0);
-	}
-
-	private function getAttempts(string $uid): int {
-		return (int)$this->config->getUserValue($uid, 'password_policy', 'failedLoginAttempts', '0');
-	}
-
-	private function setAttempts(string $uid, int $attempts): void {
-		$this->config->setUserValue($uid, 'password_policy', 'failedLoginAttempts', (string)$attempts);
 	}
 }
