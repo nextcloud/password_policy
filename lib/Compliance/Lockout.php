@@ -40,8 +40,8 @@ class Lockout implements IEntryControl {
 			throw new HintException($message, $message_t);
 		} else {
 			// clears lockout and keep authentification processing
-			$this->lockoutService->lockout($user, false);
-			$this->logger->warning(
+			$this->lockoutService->unlock($user);
+			$this->logger->info(
 				'User lockout period expired', ['app' => Application::APP_ID, 'uid' => $user->getUID()]
 			);
 		}
