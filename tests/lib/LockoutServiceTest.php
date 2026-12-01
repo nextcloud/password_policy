@@ -19,6 +19,7 @@ use OCP\Mail\IEMailTemplate;
 use OCP\Mail\IMailer;
 use OCP\Mail\IMessage;
 use PHPUnit\Framework\MockObject\MockObject;
+use Psr\Log\LoggerInterface;
 
 class LockoutServiceTest extends TestCase {
 
@@ -27,6 +28,7 @@ class LockoutServiceTest extends TestCase {
 	protected IMailer&MockObject $mailer;
 	protected IFactory&MockObject $languageFactory;
 	protected PasswordPolicyConfig&MockObject $policyConfig;
+	protected LoggerInterface&MockObject $logger;
 
 	public function setUp(): void {
 		parent::setUp();
@@ -35,12 +37,14 @@ class LockoutServiceTest extends TestCase {
 		$this->mailer = $this->createMock(IMailer::class);
 		$this->languageFactory = $this->createMock(IFactory::class);
 		$this->policyConfig = $this->createMock(PasswordPolicyConfig::class);
+		$this->logger = $this->createMock(LoggerInterface::class);
 
 		$this->instance = new LockoutService(
 			$this->userConfig,
 			$this->mailer,
 			$this->languageFactory,
 			$this->policyConfig,
+			$this->logger,
 		);
 	}
 
@@ -50,7 +54,7 @@ class LockoutServiceTest extends TestCase {
 		$before = time();
 		$this->userConfig->expects($this->once())
 			->method('setValueString')
-			->with('alice', 'password_policy', 'lockout_time', $this->anything())
+			->with('alice', 'password_policy', LockoutService::LOCKOUT_TIME_KEY, $this->anything())
 			->willReturnCallback(function ($uid, $app, $key, $value) use ($before) {
 				$this->assertGreaterThanOrEqual($before, (int)$value);
 				$this->assertLessThanOrEqual(time(), (int)$value);
@@ -69,9 +73,9 @@ class LockoutServiceTest extends TestCase {
 			->method('setValueString');
 		$this->userConfig->expects($this->once())
 			->method('deleteUserConfig')
-			->with('alice', 'password_policy', 'lockout_time');
+			->with('alice', 'password_policy', LockoutService::LOCKOUT_TIME_KEY);
 
-		$this->instance->lockout($user, false);
+		$this->instance->unlock($user);
 	}
 
 	/**
@@ -98,11 +102,11 @@ class LockoutServiceTest extends TestCase {
 
 	public function testGetAppUsers(): void {
 		$this->userConfig->expects($this->once())
-			->method('getUserIds')
-			->with('password_policy')
-			->willReturn(['alice', 'bob']);
+			->method('getValuesByUsers')
+			->with('password_policy', LockoutService::LOCKOUT_TIME_KEY)
+			->willReturn(['alice' => '1700000000', 'bob' => '1700000100', 42 => '1700000200']);
 
-		$this->assertSame(['alice', 'bob'], $this->instance->getAppUsers());
+		$this->assertSame(['alice', 'bob', '42'], $this->instance->getAppUsers());
 	}
 
 	/**
@@ -176,6 +180,78 @@ class LockoutServiceTest extends TestCase {
 		];
 	}
 
+	/**
+	 * @dataProvider noEmailProvider
+	 */
+	public function testNotifyMailWithoutEmail(?string $email): void {
+		$user = $this->getUserMock();
+		$user->method('getEMailAddress')->willReturn($email);
+
+		$this->mailer->expects($this->never())->method('createEMailTemplate');
+		$this->mailer->expects($this->never())->method('createMessage');
+		$this->mailer->expects($this->never())->method('send');
+		$this->logger->expects($this->once())
+			->method('info')
+			->with($this->anything(), $this->callback(fn (array $context) => $context['uid'] === 'alice'));
+
+		$this->instance->notifyMail($user);
+	}
+
+	public static function noEmailProvider(): array {
+		return [
+			'null' => [null],
+			'empty string' => [''],
+		];
+	}
+
+	public function testNotifyMailSendFailureIsLogged(): void {
+		$user = $this->getMailableUserMock();
+		$exception = new \RuntimeException('SMTP down');
+		$this->mailer->method('send')->willThrowException($exception);
+
+		$this->logger->expects($this->once())
+			->method('error')
+			->with($this->anything(), $this->callback(
+				fn (array $context) => $context['uid'] === 'alice' && $context['exception'] === $exception
+			));
+
+		// must not throw: the login flow should never be interrupted
+		$this->instance->notifyMail($user);
+	}
+
+	public function testNotifyMailFailedRecipientsAreLogged(): void {
+		$user = $this->getMailableUserMock();
+		$this->mailer->method('send')->willReturn(['alice@example.com']);
+
+		$this->logger->expects($this->once())
+			->method('warning')
+			->with($this->anything(), $this->callback(fn (array $context) => $context['uid'] === 'alice'));
+		$this->logger->expects($this->never())->method('error');
+
+		$this->instance->notifyMail($user);
+	}
+
+	/**
+	 * User with an email address, and the mailer/l10n mocks wired so that
+	 * the mail can be built up to the send() call.
+	 */
+	protected function getMailableUserMock(): IUser&MockObject {
+		$user = $this->getUserMock();
+		$user->method('getDisplayName')->willReturn('Alice');
+		$user->method('getEMailAddress')->willReturn('alice@example.com');
+
+		$l10n = $this->createMock(IL10N::class);
+		$l10n->method('t')->willReturnArgument(0);
+		$this->languageFactory->method('get')->willReturn($l10n);
+		$this->mailer->method('createEMailTemplate')
+			->willReturn($this->createMock(IEMailTemplate::class));
+		$message = $this->createMock(IMessage::class);
+		$message->method('setTo')->willReturnSelf();
+		$message->method('useTemplate')->willReturnSelf();
+		$this->mailer->method('createMessage')->willReturn($message);
+
+		return $user;
+	}
 	protected function getUserMock(): IUser&MockObject {
 		$user = $this->createMock(IUser::class);
 		$user->expects($this->any())
