@@ -61,9 +61,9 @@ class LockoutService {
 	public function notifyMail(IUser $user): void {
 		$email = $user->getEMailAddress();
 		if (empty($email)) {
-				$this->logger->info('User without email address, skipping lockout mail notification',
-						[ 'app' => Application::APP_ID, 'uid' => $user->getUID()]);
-				return;
+			$this->logger->info('User without email address, skipping lockout mail notification',
+				[ 'app' => Application::APP_ID, 'uid' => $user->getUID()]);
+			return;
 		}
 		try {
 			$template = $this->mailer->createEMailTemplate('password_policy.Lockout', [
