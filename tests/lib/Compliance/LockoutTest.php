@@ -94,10 +94,9 @@ class LockoutTest extends TestCase {
 		$this->policyConfig->method('getFailedLoginLockoutDuration')
 			->willReturn(15);
 		$this->lockoutService->expects($this->once())
-			->method('lockout')
-			->with($user, false);
+			->method('unlock');
 		$this->logger->expects($this->once())
-			->method('warning');
+			->method('info');
 
 		$this->instance->entryControl($user, 'password');
 	}
