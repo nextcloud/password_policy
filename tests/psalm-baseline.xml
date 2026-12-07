@@ -20,9 +20,11 @@
     </DeprecatedMethod>
   </file>
   <file src="lib/FailedLoginCompliance.php">
-    <DeprecatedMethod>
-      <code><![CDATA[getUserValue]]></code>
-      <code><![CDATA[setUserValue]]></code>
-    </DeprecatedMethod>
+    <MixedAssignment>
+      <code><![CDATA[$attempts]]></code>
+    </MixedAssignment>
+    <UndefinedInterfaceMethod>
+      <code><![CDATA[atomicIncrement]]></code>
+    </UndefinedInterfaceMethod>
   </file>
 </files>
