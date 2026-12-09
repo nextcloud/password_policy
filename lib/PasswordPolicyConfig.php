@@ -187,6 +187,16 @@ class PasswordPolicyConfig {
 	}
 
 	/**
+	 * Whether users are notified on login when their password breaks the account policy
+	 */
+	public function getCheckPasswordOnLogin(): bool {
+		return $this->appConfig->getValueBool(
+			Application::APP_ID,
+			'checkPasswordOnLogin',
+		);
+	}
+
+	/**
 	 * Format a \OCP\Security\PasswordContext to a human readable string
 	 * @since 3.0.0
 	 */
