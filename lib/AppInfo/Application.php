@@ -14,9 +14,11 @@ use OCA\Password_Policy\Listener\BeforePasswordUpdatedEventListener;
 use OCA\Password_Policy\Listener\BeforeUserLoggedInEventListener;
 use OCA\Password_Policy\Listener\FailedLoginListener;
 use OCA\Password_Policy\Listener\GenerateSecurePasswordEventListener;
+use OCA\Password_Policy\Listener\LoginPasswordCheckListener;
 use OCA\Password_Policy\Listener\PasswordUpdatedEventListener;
 use OCA\Password_Policy\Listener\SuccesfullLoginListener;
 use OCA\Password_Policy\Listener\ValidatePasswordPolicyEventListener;
+use OCA\Password_Policy\Notification\Notifier;
 use OCP\AppFramework\App;
 use OCP\AppFramework\Bootstrap\IBootContext;
 use OCP\AppFramework\Bootstrap\IBootstrap;
@@ -49,6 +51,9 @@ class Application extends App implements IBootstrap {
 		$context->registerEventListener(BeforeUserLoggedInWithCookieEvent::class, BeforeUserLoggedInEventListener::class);
 		$context->registerEventListener(LoginFailedEvent::class, FailedLoginListener::class);
 		$context->registerEventListener(UserLoggedInEvent::class, SuccesfullLoginListener::class);
+		$context->registerEventListener(UserLoggedInEvent::class, LoginPasswordCheckListener::class);
+
+		$context->registerNotifierService(Notifier::class);
 	}
 
 	#[\Override]
