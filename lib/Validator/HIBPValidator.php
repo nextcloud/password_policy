@@ -46,7 +46,7 @@ class HIBPValidator implements IValidator {
 				);
 			} catch (\Exception $e) {
 				$this->logger->info('Could not connect to HaveIBeenPwned API', ['exception' => $e]);
-				return;
+				throw new LookupFailedException(previous: $e);
 			}
 
 			$result = $response->getBody();
@@ -55,7 +55,7 @@ class HIBPValidator implements IValidator {
 			}
 			if ($result === null || $result === false) {
 				$this->logger->info('Could not read content from HaveIBeenPwned API, body was null');
-				return;
+				throw new LookupFailedException();
 			}
 			$result = preg_replace('/^([0-9A-Z]+:0)$/m', '', $result);
 

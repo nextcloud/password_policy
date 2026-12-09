@@ -9,6 +9,7 @@ import type { ILoginConfig } from '../types.d.ts'
 import { loadState } from '@nextcloud/initial-state'
 import { t } from '@nextcloud/l10n'
 import { ref, watch } from 'vue'
+import NcCheckboxRadioSwitch from '@nextcloud/vue/components/NcCheckboxRadioSwitch'
 import NcInputField from '@nextcloud/vue/components/NcInputField'
 import NcNoteCard from '@nextcloud/vue/components/NcNoteCard'
 import { logger } from '../logger.ts'
@@ -17,6 +18,12 @@ const config = ref(loadState<ILoginConfig>('password_policy', 'loginConfig'))
 const oldConfig: ILoginConfig = { ...config.value }
 
 watch(config, saveComplianceConfig, { deep: true })
+
+const checkPasswordOnLogin = ref(loadState<boolean>('password_policy', 'checkPasswordOnLogin'))
+watch(checkPasswordOnLogin, (value) => {
+	window.OCP.AppConfig.setValue('password_policy', 'checkPasswordOnLogin', value ? '1' : '0')
+})
+
 /**
  * Save the changed configuration on the backend
  */
@@ -82,6 +89,15 @@ function saveComplianceConfig(): void {
 				:heading="t('password_policy', 'Password expiration')"
 				:text="t('password_policy', 'Warning: enabling password expiration is nowadays considered a security risk by several security agencies.')"
 				type="warning" />
+		</div>
+
+		<div :class="$style.inputField">
+			<NcCheckboxRadioSwitch v-model="checkPasswordOnLogin" type="switch">
+				{{ t('password_policy', 'Check passwords on login') }}
+				<template #description>
+					{{ t('password_policy', 'Notify users whose password does not meet the account password policy. This also covers accounts whose password is not managed by Nextcloud, for example LDAP accounts. The login itself is never blocked. Passwords that passed are checked again after 14 days, also after the policy was changed.') }}
+				</template>
+			</NcCheckboxRadioSwitch>
 		</div>
 	</form>
 </template>
