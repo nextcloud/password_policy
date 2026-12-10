@@ -8,6 +8,7 @@ declare(strict_types=1);
 
 namespace OCA\Password_Policy\Compliance;
 
+use OCA\Password_Policy\AuditLog\Operation;
 use OCA\Password_Policy\PasswordPolicyConfig;
 use OCP\EventDispatcher\IEventDispatcher;
 use OCP\HintException;
@@ -76,6 +77,9 @@ class Expiration implements IUpdatable, IEntryControl {
 		) {
 			$message = 'Password is expired, please use forgot password method to reset';
 			$message_t = $this->l->t('Password is expired, please use forgot password method to reset');
+			$this->eventDispatcher->dispatchTyped(Operation::LoginPasswordExpired->event('Login of user %s was denied because the password has expired', [
+				'userId' => $user->getUID(),
+			]));
 			throw new HintException($message, $message_t);
 		}
 	}
