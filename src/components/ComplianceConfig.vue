@@ -72,7 +72,7 @@ function saveComplianceConfig(): void {
 			<NcNoteCard
 				v-show="config.maximumLoginAttempts > 0"
 				:heading="t('password_policy', 'Maximum login attempts')"
-				:text="t('password_policy', 'Please note, this option is meant to protect attacked accounts. Permanent locked accounts have to be unlocked manually by administration. Timed locked accounts will be automatically re-enabled after the specified time. Attackers that try to guess passwords of accounts will have their IP address blocked by the bruteforce protection independent from this setting.')"
+				:text="t('password_policy', 'Please note, this option is meant to protect attacked accounts. Permanent locked accounts have to be unlocked manually by administration. Timed locked accounts will be automatically re-enabled after the specified time. During the lockout period, the affected user\'s desktop and mobile clients will also stop syncing. Attackers that try to guess passwords of accounts will have their IP address blocked by the bruteforce protection independent from this setting.')"
 				type="info" />
 			<fieldset
 				v-if="config.maximumLoginAttempts > 0"
