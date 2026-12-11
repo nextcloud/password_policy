@@ -12,7 +12,7 @@ import NcInputField from '@nextcloud/vue/dist/Components/NcInputField.js'
 import NcNoteCard from '@nextcloud/vue/dist/Components/NcNoteCard.js'
 
 const config = ref(loadState<ILoginConfig>('password_policy', 'loginConfig'))
-const oldConfig = ref(loadState<ILoginConfig>('password_policy', 'loginConfig'))
+const oldConfig: ILoginConfig = { ...config.value }
 
 watch(config, saveComplianceConfig, { deep: true })
 /**
@@ -26,13 +26,13 @@ function saveComplianceConfig(): void {
 		let numericValue = Math.max(value || 0, 0)
 		numericValue = Number.isNaN(numericValue) ? 0 : numericValue
 
-		console.debug(numericValue, value, oldConfig.value[key])
+		console.debug(numericValue, value, oldConfig[key])
 
-		if (oldConfig.value[key] !== numericValue) {
+		if (oldConfig[key] !== numericValue) {
 			// save the value on the backend
 			window.OCP.AppConfig.setValue('password_policy', key, JSON.stringify(numericValue))
 			// update in the config
-			oldConfig.value[key] = numericValue
+			oldConfig[key] = numericValue
 		}
 		// check if the current config has an invalid value and replace with the sanitized if it has
 		if (config.value[key] !== numericValue) {
