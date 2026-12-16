@@ -12,6 +12,7 @@ use OCA\Password_Policy\Validator\CommonPasswordsValidator;
 use OCA\Password_Policy\Validator\HIBPValidator;
 use OCA\Password_Policy\Validator\IValidator;
 use OCA\Password_Policy\Validator\LengthValidator;
+use OCA\Password_Policy\Validator\LookupFailedException;
 use OCA\Password_Policy\Validator\NumericCharacterValidator;
 use OCA\Password_Policy\Validator\SpecialCharactersValidator;
 use OCA\Password_Policy\Validator\UpperCaseLoweCaseValidator;
@@ -35,6 +36,23 @@ class PasswordValidator {
 	 * @throws HintException
 	 */
 	public function validate(string $password, ?PasswordContext $context = null): void {
+		$violations = $this->getViolations($password, $context);
+		if (!empty($violations)) {
+			throw new HintException(
+				implode(' ', array_map(static fn (HintException $e): string => $e->getMessage(), $violations)),
+				implode(' ', array_map(static fn (HintException $e): string => $e->getHint(), $violations)),
+			);
+		}
+	}
+
+	/**
+	 * Get the rules the given password breaks, keyed by the validator class
+	 *
+	 * @param bool $failOnLookupError Throw instead of treating a rule as passed when its external service is unavailable
+	 * @return array<class-string<IValidator>, HintException>
+	 * @throws LookupFailedException
+	 */
+	public function getViolations(string $password, ?PasswordContext $context = null, bool $failOnLookupError = false): array {
 		$validators = [
 			CommonPasswordsValidator::class,
 			LengthValidator::class,
@@ -44,8 +62,7 @@ class PasswordValidator {
 			HIBPValidator::class,
 		];
 
-		$errors = [];
-		$hints = [];
+		$violations = [];
 		foreach ($validators as $validator) {
 			try {
 				/** @var IValidator $instance */
@@ -59,16 +76,14 @@ class PasswordValidator {
 			try {
 				$instance->validate($password, $context);
 			} catch (HintException $e) {
-				$errors[] = $e->getMessage();
-				$hints[] = $e->getHint();
+				$violations[$validator] = $e;
+			} catch (LookupFailedException $e) {
+				if ($failOnLookupError) {
+					throw $e;
+				}
 			}
 		}
 
-		if (!empty($errors)) {
-			throw new HintException(
-				implode(' ', $errors),
-				implode(' ', $hints)
-			);
-		}
+		return $violations;
 	}
 }

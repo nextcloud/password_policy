@@ -34,6 +34,8 @@ class Settings implements ISettings {
 			'maximumLoginAttempts' => $this->config->getMaximumLoginAttempts(),
 		]);
 
+		$this->initialStateService->provideInitialState('checkPasswordOnLogin', $this->config->getCheckPasswordOnLogin());
+
 		return new TemplateResponse($this->appName, 'settings');
 	}
 
