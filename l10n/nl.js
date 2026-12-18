@@ -1,7 +1,7 @@
 OC.L10N.register(
     "password_policy",
     {
-    "Password is expired, please use forgot password method to reset" : "Wachtwoord verlopen, gebruik 'wachtwoord vergeten' om te herstellen",
+    "Password is expired, please use forgot password method to reset" : "Wachtwoord verlopen, gebruik 'wachtwoord vergeten' om opnieuw in te stellen",
     "Password must not have been used recently before." : "Het wachtwoord mag niet onlangs al gebruikt zijn.",
     "Password is among the 1,000,000 most common ones. Please make it unique." : "Het wachtwoord behoort tot de 1.000.000 meest gebruikte wachtwoorden. Maak het meer uniek.",
     "Password is present in compromised password list. Please choose a different password." : "Het wachtwoord is aanwezig in de lijst met gecompromitteerde wachtwoorden. Kies een ander.",
@@ -30,7 +30,7 @@ OC.L10N.register(
     "Enforce numeric characters" : "Cijfers verplichten",
     "Enforce special characters" : "Speciale tekens verplichten",
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Wachtwoord controleren met de lijst van gelekte wachtwoorden van haveibeenpwned.com",
-    "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Deze controle maakt een hash van het wachtwoord en verstuurt de eerste 5 tekens van deze hash naar de haveibeenpwned.com-API om een lijst op te halen met al de hashes die ook daarmee beginnen. Daarna wordt deze lijst tegen de Nextcloud-installatie gehouden om te controleren of de wachtwoordhash als resultaat terugkomt.",
+    "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Deze controle maakt een hash van het wachtwoord en verzendt de eerste 5 tekens van deze hash naar de haveibeenpwned.com-API om een lijst op te halen met al de hashes die ook daarmee beginnen. Daarna wordt deze lijst tegen de Nextcloud-installatie gehouden om te controleren of de wachtwoordhash als resultaat terugkomt.",
     "Account password policies" : "Wachtwoordbeleid voor accounts",
     "Share password policies" : "Wachtwoordbeleid voor delingen"
 },
