@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Slaptažodžio galiojimo pabaiga",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Įspėjimas: šiuo metu dalis saugumo tarnybų laiko slaptažodžių galiojimo pabaigos nustatymą kaip saugumo riziką.",
     "Remove policy" : "Panaikinti taisyklę",
-    "Minimum password length" : "Mažiausias slaptažodžio ilgis",
     "Forbid common passwords" : "Uždrausti paplitusius slaptažodžius",
     "Enforce upper and lower case characters" : "Versti naudoti didžiąsias ir mažąsias raides",
     "Enforce numeric characters" : "Versti naudoti skaitmenų simbolius",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Patikrinkite slaptažodį pažeistų slaptažodžių sąraše \"haveibeenpwned.com\"",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Ši patikra sukuria slaptažodžio šifrą ir nusiunčia pirmuosius 5 šio šifro simbolius į „haveibeenpwned.com“ API, kad gautų visų šifrų, prasidedančių šiais simboliais, sąrašą. Tada „Nextcloud“ instancijoje patikrinama, ar slaptažodžio šifras yra rezultatų sąraše.",
     "Account password policies" : "Paskyros slaptažodžių taisyklės",
-    "Share password policies" : "Pasidalinti slaptažodžių taisyklėmis"
+    "Share password policies" : "Pasidalinti slaptažodžių taisyklėmis",
+    "Minimum password length" : "Mažiausias slaptažodžio ilgis"
 },
 "nplurals=4; plural=(n % 10 == 1 && (n % 100 > 19 || n % 100 < 11) ? 0 : (n % 10 >= 2 && n % 10 <=9) && (n % 100 > 19 || n % 100 < 11) ? 1 : n % 1 != 0 ? 2: 3);");

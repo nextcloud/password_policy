@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "انقضای رمز عبور  ",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "هشدار: فعال‌سازی انقضای رمز عبور امروزه توسط چندین آژانس امنیتی یک ریسک امنیتی تلقی می‌شود  ",
     "Remove policy" : "حذف خط‌مشی  ",
-    "Minimum password length" : "حداقل طول رمز عبور  ",
     "Forbid common passwords" : "ممنوعیت رمزهای رایج  ",
     "Enforce upper and lower case characters" : "اعمال حروف بزرگ و کوچک  ",
     "Enforce numeric characters" : "اعمال کاراکترهای عددی  ",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "بررسی رمز عبور در برابر لیست رمزهای لو رفته از haveibeenpwned.com  ",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "این بررسی یک هش از رمز عبور ایجاد کرده و ۵ کاراکتر اول این هش را به API haveibeenpwned.com ارسال می‌کند تا لیستی از تمام هش‌هایی که با آن شروع می‌شوند دریافت کند. سپس در نمونه نکست‌کلود بررسی می‌کند که آیا هش رمز عبور در مجموعه نتایج وجود دارد یا خیر  ",
     "Account password policies" : "خط‌مشی‌های رمز عبور حساب  ",
-    "Share password policies" : "خط‌مشی‌های رمز عبور اشتراک‌گذاری"
+    "Share password policies" : "خط‌مشی‌های رمز عبور اشتراک‌گذاری",
+    "Minimum password length" : "حداقل طول رمز عبور  "
 },
 "nplurals=2; plural=(n > 1);");

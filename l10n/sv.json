@@ -22,7 +22,6 @@
     "Password expiration" : "Lösenordets giltighetstid",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Varning: Flera säkerhetsmyndigheter anser numera att tidsbegränsade lösenord medför en säkerhetsrisk.",
     "Remove policy" : "Ta bort regel",
-    "Minimum password length" : "Minsta lösenordslängd",
     "Forbid common passwords" : "Förbjud de vanligaste lösenorden",
     "Enforce upper and lower case characters" : "Kräv både stora och små bokstäver",
     "Enforce numeric characters" : "Kräv siffror",
@@ -30,6 +29,7 @@
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Kontrollera lösenordet mot listan med läckta lösenord från haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Kontrollen beräknar ett hashvärde av lösenordet och skickar de fem första tecknen i hashvärdet till haveibeenpwned.com API:t för att hämta hashvärden som börjar med samma tecken. Sedan kontrollerar Nextcloud-instansen om lösenordets hashvärde finns bland dem.",
     "Account password policies" : "Lösenordsregler för konton",
-    "Share password policies" : "Lösenordsregler för delningar"
+    "Share password policies" : "Lösenordsregler för delningar",
+    "Minimum password length" : "Minsta lösenordslängd"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

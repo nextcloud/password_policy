@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Caducidade do contrasinal",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Advertencia: activar a caducidade do contrasinal está considerado hoxe en día un risco de seguridade por varias axencias de seguridade.",
     "Remove policy" : "Retirar a directiva",
-    "Minimum password length" : "Lonxitude mínima do contrasinal",
     "Forbid common passwords" : "Prohibir contrasinais comúns",
     "Enforce upper and lower case characters" : "Facer obrigatorios os caracteres en maiúsculas e minúsculas",
     "Enforce numeric characters" : "Facer obrigatorios os caracteres numéricos",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Comprobar o contrasinal contra a lista de contrasinais comprometidos de haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Esta comprobación crea un resumo criptográfico dos contrasinais e envía os 5 primeiros caracteres deste resumo criptográfico á API de haveibeenpwned.com para recuperar unha lista de todos os resumo criptográfico que comezan desa forma. Após comprobase na instancia de Nextcloud se o resumo criptográfico do contrasinal está no conxunto de resultados.",
     "Account password policies" : "Directiva de contrasinais de contas",
-    "Share password policies" : "Directiva de contrasinais de comparticións"
+    "Share password policies" : "Directiva de contrasinais de comparticións",
+    "Minimum password length" : "Lonxitude mínima do contrasinal"
 },
 "nplurals=2; plural=(n != 1);");

@@ -22,7 +22,6 @@
     "Password expiration" : "Adgangskodeudløb",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Advarsel: aktivering af udløb af adgangskode betragtes i dag som en sikkerhedsrisiko af flere sikkerhedsbureauer.",
     "Remove policy" : "Fjern politik",
-    "Minimum password length" : "Minimumslængde på adgangskoder",
     "Forbid common passwords" : "Forbyd almindelige adgangskoder",
     "Enforce upper and lower case characters" : "Gennemtving små og store bogstaver",
     "Enforce numeric characters" : "Gennemtving tal",
@@ -30,6 +29,7 @@
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Tjek adgangskoder mod listen over kompromitterede adgangskoder fra haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Tjekket danner en hash af adgangskoden og sender de første 5 tegn af hashen til API'et hos haveibeenpwned.com for at hente en liste over alle hashes, der begynder med dem. Derefter tjekker Nextcloud-installationen, om adgangskodens hash findes i resultatet.",
     "Account password policies" : "Politikker for kontoadgangskoder",
-    "Share password policies" : "Politikker for delingsadgangskoder"
+    "Share password policies" : "Politikker for delingsadgangskoder",
+    "Minimum password length" : "Minimumslængde på adgangskoder"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

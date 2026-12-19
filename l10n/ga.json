@@ -22,7 +22,6 @@
     "Password expiration" : "Pasfhocal in éag",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Rabhadh: measann go leor gníomhaireachtaí slándála gur riosca slándála é ceadú dul in éag pasfhocail.",
     "Remove policy" : "Bain polasaí",
-    "Minimum password length" : "Íosfhad pasfhocail",
     "Forbid common passwords" : "Cosc ar phasfhocail choitianta",
     "Enforce upper and lower case characters" : "Cuir carachtair cás uachtair agus cás íochtair i bhfeidhm",
     "Enforce numeric characters" : "Cuir carachtair uimhriúla i bhfeidhm",
@@ -30,6 +29,7 @@
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Seiceáil an pasfhocal in aghaidh an liosta pasfhocail sáraithe ó haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Cruthaíonn an tseiceáil seo hash den fhocal faire agus seolann sé na chéad 5 charachtar den hash seo chuig an haveibeenpwned.com API chun liosta a fháil de na hashes ar fad a thosaíonn leo siúd. Ansin seiceálann sé ar an gcéad Nextcloud an bhfuil an hash pasfhocal sa tacar torthaí.",
     "Account password policies" : "Polasaithe pasfhocail cuntais",
-    "Share password policies" : "Roinn polasaithe pasfhocail"
+    "Share password policies" : "Roinn polasaithe pasfhocail",
+    "Minimum password length" : "Íosfhad pasfhocail"
 },"pluralForm" :"nplurals=5; plural=(n==1 ? 0 : n==2 ? 1 : n<7 ? 2 : n<11 ? 3 : 4);"
 }

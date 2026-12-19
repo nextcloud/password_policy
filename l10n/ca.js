@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Caducitat de la contrasenya",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Avís: habilitar la caducitat de la contrasenya es considera avui dia un risc per a la seguretat per part de diverses agències de seguretat.",
     "Remove policy" : "Suprimeix la política",
-    "Minimum password length" : "Longitud mínima de la contrasenya",
     "Forbid common passwords" : "Prohibeix les contrasenyes freqüents",
     "Enforce upper and lower case characters" : "Força els caràcters en majúscula i minúscula",
     "Enforce numeric characters" : "Força els caràcters numèrics",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Comprova la contrasenya amb la llista de contrasenyes compromeses de haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Aquesta comprovació crea una suma de verificació de la contrasenya i n'envia els 5 primers caràcters a l'API de haveibeenpwned.com per a recuperar una llista de totes les sumes de verificació que comencen per aquests caràcters. A continuació, comprova a la instància del Nextcloud si la contrasenya es troba en el conjunt de resultats.",
     "Account password policies" : "Polítiques de contrasenya del compte",
-    "Share password policies" : "Comparteix polítiques de contrasenyes"
+    "Share password policies" : "Comparteix polítiques de contrasenyes",
+    "Minimum password length" : "Longitud mínima de la contrasenya"
 },
 "nplurals=2; plural=(n != 1);");
