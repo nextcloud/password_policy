@@ -22,7 +22,6 @@
     "Password expiration" : "Нууц үгийн хугацаа дуусах",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Анхааруулга: нууц үгийн дуусах хугацааг идэвхжүүлэх нь одоогийн байдлаар хэд хэдэн аюулгүй байдлын агентлагуудаар аюулгүй байдлын эрсдэл гэж тооцогддог болсон.",
     "Remove policy" : "Бодлого хасах",
-    "Minimum password length" : "Нууц үгийн хамгийн бага урт",
     "Forbid common passwords" : "Өргөн хэрэглээний нууц үг хориглох",
     "Enforce upper and lower case characters" : "Том, жижиг үсэг шаардах",
     "Enforce numeric characters" : "Тоон тэмдэгт шаардах",
@@ -30,6 +29,7 @@
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Нууц үгийг haveibeenpwned.com-с авсан задарсан нууц үгийн жагсаалттай харьцуулан шалгах",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Энэ шалгалт нь нууц үгийн хэшийг үүсгэж, тэр хэшийн эхний 5 тэмдэгтийг тэдгээрээр эхэлсэн бүх хэшийн жагсаалтыг авахын тулд haveibeenpwned.com API-д илгээдэг. Дараа нь нууц үгийн хэш үр дүнгийн багцад байгаа эсэхийг Nextcloud инстанц дээр шалгадаг.",
     "Account password policies" : "Хаягийн нууц үгийн бодлого",
-    "Share password policies" : "Хуваалцалтын нууц үгийн бодлого"
+    "Share password policies" : "Хуваалцалтын нууц үгийн бодлого",
+    "Minimum password length" : "Нууц үгийн хамгийн бага урт"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

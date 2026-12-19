@@ -22,7 +22,6 @@
     "Password expiration" : "Password expiration",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Warning: enabling password expiration is nowadays considered a security risk by several security agencies.",
     "Remove policy" : "Remove policy",
-    "Minimum password length" : "Minimum password length",
     "Forbid common passwords" : "Forbid common passwords",
     "Enforce upper and lower case characters" : "Enforce upper and lower case characters",
     "Enforce numeric characters" : "Enforce numeric characters",
@@ -30,6 +29,7 @@
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Check password against the list of breached passwords from haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set.",
     "Account password policies" : "Account password policies",
-    "Share password policies" : "Share password policies"
+    "Share password policies" : "Share password policies",
+    "Minimum password length" : "Minimum password length"
 },"pluralForm" :"nplurals=1; plural=0;"
 }

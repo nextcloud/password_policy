@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Ablauf des Passworts",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Achtung: Die Aktivierung des Ablaufs von Passwörtern wird heutzutage von verschiedenen Sicherheitsbehörden als Sicherheitsrisiko betrachtet.",
     "Remove policy" : "Richtlinie entfernen",
-    "Minimum password length" : "Minimale Passwortlänge",
     "Forbid common passwords" : "Häufig verwendete Passwörter verbieten",
     "Enforce upper and lower case characters" : "Groß- und Kleinbuchstaben erzwingen",
     "Enforce numeric characters" : "Zahlen erzwingen",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Das Passwort gegen eine Liste von geknackten Passwörtern bei haveibeenpwned.com prüfen.",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Es wird ein Hash des Passwortes erstellt und dessen erste 5 Zeichen an haveibeenpwned.com gesendet. Danach wird eine Liste aller Hashes empfangen, welche mit diesen 5 Zeichen beginnen. Nextcloud prüft nun, ob der Hash des eingegebenen Passwortes in der Liste der Hashes enthalten ist.",
     "Account password policies" : "Kontopasswortrichtlinien",
-    "Share password policies" : "Passwortrichtlinien freigeben"
+    "Share password policies" : "Passwortrichtlinien freigeben",
+    "Minimum password length" : "Minimale Passwortlänge"
 },
 "nplurals=2; plural=(n != 1);");
