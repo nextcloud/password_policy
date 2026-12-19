@@ -22,7 +22,6 @@
     "Password expiration" : "パスワードの有効期限",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "警告:パスワードの有効期限を有効にすることは、いくつかのセキュリティ機関によってセキュリティリスクと見なされています。",
     "Remove policy" : "ポリシーを削除",
-    "Minimum password length" : "最低限のパスワードの長さ",
     "Forbid common passwords" : "一般的なパスワードを禁止する",
     "Enforce upper and lower case characters" : "大文字と小文字を必ず含む",
     "Enforce numeric characters" : "数字を必ず含む",
@@ -30,6 +29,7 @@
     "Check password against the list of breached passwords from haveibeenpwned.com" : "haveibeenpwned.comの侵害されたパスワードのリストと比較してパスワードをチェックする",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "このチェックでは、パスワードのハッシュを生成して先頭5文字をhaveibeenpwned.com APIに送信し、その5文字から始まるすべてのハッシュリストを取得します。 そして、パスワードハッシュが結果セットに含まれているかどうかNextcloudサーバーをチェックします。",
     "Account password policies" : "アカウントパスワードポリシー",
-    "Share password policies" : "パスワードポリシーの共有"
+    "Share password policies" : "パスワードポリシーの共有",
+    "Minimum password length" : "最低限のパスワードの長さ"
 },"pluralForm" :"nplurals=1; plural=0;"
 }

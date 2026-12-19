@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Kedaluwarsa kata sandi",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Peringatan: mengaktifkan kedaluwarsa kata sandi saat ini dianggap sebagai risiko keamanan oleh beberapa lembaga keamanan.",
     "Remove policy" : "Hapus kebijakan",
-    "Minimum password length" : "Panjang kata sandi minimum",
     "Forbid common passwords" : "Larang kata sandi  yang sering digunakan",
     "Enforce upper and lower case characters" : "Berlakukan pemakaian huruf besar dan huruf kecil",
     "Enforce numeric characters" : "Berlakukan karakter numerik",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Periksa kata sandi terhadap daftar kata sandi yang bocor dari haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Pemeriksaan ini membuat hash dari kata sandi dan mengirimkan 5 karakter pertama dari hash tersebut ke API haveibeenpwned.com untuk mengambil daftar semua hash yang dimulai dengan karakter tersebut. Kemudian ia memeriksa pada instans Nextcloud apakah hash kata sandi ada dalam set hasil tersebut.",
     "Account password policies" : "Kebijakan kata sandi akun",
-    "Share password policies" : "Kebijakan kata sandi berbagi"
+    "Share password policies" : "Kebijakan kata sandi berbagi",
+    "Minimum password length" : "Panjang kata sandi minimum"
 },
 "nplurals=1; plural=0;");

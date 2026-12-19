@@ -13,12 +13,12 @@ OC.L10N.register(
     "Allows admins to configure a password policy" : "Позволява на администраторите да конфигурират политиката за парола",
     "Allow admin to define certain pre-conditions for password, e.g. enforce a minimum length" : "Позволява на администратора да дефинира определени предварителни условия за парола, напр. налагат минимална дължина",
     "Number of days until user password expires" : "Брой дни до изтичане на паролата на потребителя",
-    "Minimum password length" : "Минимална дължина на паролата",
     "Forbid common passwords" : "Забранени са лесните пароли",
     "Enforce upper and lower case characters" : "Изискват се главни и малки букви",
     "Enforce numeric characters" : "Изискват се числа",
     "Enforce special characters" : "Изискват се специални символи",
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Паролите се проверяват за присъствие в списъка на пароли изтекли в Интернет от haveibeenpwnd.com",
-    "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Тази проверка създава хеш на паролата и изпраща първите 5 знака от този хеш към API на hasibeenpwned.com, за да извлече списък с всички хешове, които започват с тях. След това проверява на Nextcloud  екземпляра дали хешът на паролата е в набора от резултати."
+    "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Тази проверка създава хеш на паролата и изпраща първите 5 знака от този хеш към API на hasibeenpwned.com, за да извлече списък с всички хешове, които започват с тях. След това проверява на Nextcloud  екземпляра дали хешът на паролата е в набора от резултати.",
+    "Minimum password length" : "Минимална дължина на паролата"
 },
 "nplurals=2; plural=(n != 1);");

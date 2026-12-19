@@ -22,7 +22,6 @@
     "Password expiration" : "پارولنىڭ ۋاقتى ئۆتۈش",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "ئاگاھلاندۇرۇش: مەخپىي نومۇرنىڭ مۇددىتى توشۇش ھازىر بىر قانچە بىخەتەرلىك ئورگانلىرىنىڭ بىخەتەرلىك خەۋىپى دەپ قارىلىدۇ.",
     "Remove policy" : "تۈزۈمنى ئۆچۈر",
-    "Minimum password length" : "ئەڭ تۆۋەن پارول ئۇزۇنلۇقى",
     "Forbid common passwords" : "ئورتاق مەخپىي نومۇرنى مەنئى قىلىڭ",
     "Enforce upper and lower case characters" : "چوڭ ۋە كىچىك ھەرپلەرنى ئىشلىتىڭ",
     "Enforce numeric characters" : "رەقەملىك ھەرپلەرنى ئىجرا قىلىڭ",
@@ -30,6 +29,7 @@
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Haveibeenpwned.com دىكى پارولنىڭ بۇزۇلغان پارول تىزىملىكىگە قارشى پارولنى تەكشۈرۈڭ",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "بۇ تەكشۈرۈش پارولنىڭ ھەش-پەش دېگۈسىنى ھاسىل قىلىدۇ ۋە بۇ ھاشنىڭ ئالدىنقى 5 ھەرپلىرىنى haveibeenpwned.com API غا ئەۋەتىپ ، شۇلاردىن باشلانغان بارلىق ئالدىراشلارنىڭ تىزىملىكىنى ئالىدۇ. ئاندىن Nextcloud مىسالىدا پارول hash نىڭ نەتىجە توپلىمى بار-يوقلۇقىنى تەكشۈرىدۇ.",
     "Account password policies" : "ھېسابات پارول تۈزۈملىرى",
-    "Share password policies" : "پارول تۈزۈملىرىنى ھەمبەھىرلە"
+    "Share password policies" : "پارول تۈزۈملىرىنى ھەمبەھىرلە",
+    "Minimum password length" : "ئەڭ تۆۋەن پارول ئۇزۇنلۇقى"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

@@ -22,7 +22,6 @@
     "Password expiration" : "Parolning amal qilish muddati",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Ogohlantirish: Parolning amal qilish muddatini yoqish bugungi kunda bir nechta xavfsizlik agentliklari tomonidan xavfsizlik xavfi hisoblanadi.",
     "Remove policy" : "Siyosatni olib tashlash",
-    "Minimum password length" : "Minimal parol uzunligi",
     "Forbid common passwords" : "Umumiy parollarni taqiqlash",
     "Enforce upper and lower case characters" : "Katta va kichik harflarni belgilang",
     "Enforce numeric characters" : "Raqamli belgilarni majburlash",
@@ -30,6 +29,7 @@
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Parolni haveibeenpwned.com saytidagi buzilgan parollar roʻyxati bilan tekshiring",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Ushbu tekshirish parol xeshini yaratadi va ular bilan boshlangan barcha xeshlar ro'yxatini olish uchun bu xeshning dastlabki 5 ta belgisini haveibeenpwned.com API ga yuboradi. Keyin u Nextcloud misolida parol xeshi natijalar to'plamida mavjudligini tekshiradi.",
     "Account password policies" : "Hisob paroli siyosati",
-    "Share password policies" : "Parol siyosatlarini ulashish"
+    "Share password policies" : "Parol siyosatlarini ulashish",
+    "Minimum password length" : "Minimal parol uzunligi"
 },"pluralForm" :"nplurals=1; plural=0;"
 }

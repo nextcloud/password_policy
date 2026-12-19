@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Istek zaporke",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Upozorenje: omogućavanje isteka zaporke danas se smatra sigurnosnim rizikom prema mišljenju više sigurnosnih agencija.",
     "Remove policy" : "Ukloni pravila",
-    "Minimum password length" : "Minimalna dužina zaporke",
     "Forbid common passwords" : "Zabrani česte zaporke",
     "Enforce upper and lower case characters" : "Obavezna uporaba velikih i malih slova",
     "Enforce numeric characters" : "Obavezna uporaba numeričkih znakova",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Usporedite zaporku s popisom objavljenih zaporki s web-mjesta hasibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Ova provjera stvara kod kontrolni identifikacijski broj (hash) zaporke i šalje prvih 5 znakova tog broja API-ju web-mjesta hasibeenpwned.com s ciljem dohvaćanja popisa svih kontrolnih identifikacijskih brojeva koji počinju tim znakovima. Zatim se u instanci Nextclouda provjerava je li taj broj zaporke u skupu rezultata.",
     "Account password policies" : "Pravila zaporki računa",
-    "Share password policies" : "Pravila zaporki za dijeljenja"
+    "Share password policies" : "Pravila zaporki za dijeljenja",
+    "Minimum password length" : "Minimalna dužina zaporke"
 },
 "nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;");
