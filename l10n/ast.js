@@ -14,12 +14,12 @@ OC.L10N.register(
     "Allow admin to define certain pre-conditions for password, e.g. enforce a minimum length" : "Permite a l'alministración definir ciertos criterios pa les contraseñes, como afitar una llongura mínima.",
     "Number of login attempts before the user account will be disabled until manual action is taken. (0 for no limit)" : "El númberu d'intentos p'aniciar la sesión enantes de que la cuenta del usuariu se desactive hasta que faiga una aición manual (0 pa nun tener llende)",
     "Number of days until user password expires" : "Númberu de díes hasta que la contraseña del usuariu caduque",
-    "Minimum password length" : "Llongura mínima de la contraseña",
     "Forbid common passwords" : "Prohibir les contraseñes habituales",
     "Enforce upper and lower case characters" : "Obligar a poner mayúscules y minúscules",
     "Enforce numeric characters" : "Obligar a poner númberos",
     "Enforce special characters" : "Obligar a poner caráuteres especiales",
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Comprueba la contraseña na llista de contraseñes comprometíes de haveibeenpwned.com",
-    "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Esta comprobación crea un hash de la contraseña y unvia los primeros 5 caráuteres a l'API de haveibeenpwned.com pa recuperar una llista de tolos hashes que comiencen per estos caráuteres. Dempués, comprueba na instancia de Nextcloud si'l hash de la contraseña ta nel conxuntu de resultaos."
+    "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Esta comprobación crea un hash de la contraseña y unvia los primeros 5 caráuteres a l'API de haveibeenpwned.com pa recuperar una llista de tolos hashes que comiencen per estos caráuteres. Dempués, comprueba na instancia de Nextcloud si'l hash de la contraseña ta nel conxuntu de resultaos.",
+    "Minimum password length" : "Llongura mínima de la contraseña"
 },
 "nplurals=2; plural=(n != 1);");

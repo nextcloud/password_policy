@@ -22,7 +22,6 @@
     "Password expiration" : "Истечение срока действия пароля",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Внимание: ряд ведомств по информационной безопасности сейчас считает ограничение срока действия паролей угрозой безопасности.",
     "Remove policy" : "Удалить политику",
-    "Minimum password length" : "Минимальная длина пароля",
     "Forbid common passwords" : "Запретить простые пароли",
     "Enforce upper and lower case characters" : "Должны присутствовать символы в разных регистрах",
     "Enforce numeric characters" : "Должны присутствовать цифры",
@@ -30,6 +29,7 @@
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Проверять пароль по списку утёкших паролей haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Для проверки создаётся хеш пароля, и первые 5 символов хеша передаются в API haveibeenpwned.com, который возвращает все хеши, начинающиеся с них. Затем сервер Nextcloud проверяет, есть ли среди них хеш пароля.",
     "Account password policies" : "Политика паролей учётных записей",
-    "Share password policies" : "Политика паролей для общих ресурсов"
+    "Share password policies" : "Политика паролей для общих ресурсов",
+    "Minimum password length" : "Минимальная длина пароля"
 },"pluralForm" :"nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);"
 }

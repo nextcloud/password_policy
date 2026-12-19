@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Expirarea parolei",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Atenție: activarea expirării parolelor este considerată astăzi un risc de securitate de mai multe agenții de securitate.",
     "Remove policy" : "Elimină politica",
-    "Minimum password length" : "Lungimea minimă a parolei",
     "Forbid common passwords" : "Interzice parolele comune",
     "Enforce upper and lower case characters" : "Impune litere mari și mici",
     "Enforce numeric characters" : "Impune cifre",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Verifică parola în lista parolelor compromise de pe haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Această verificare creează un hash al parolei și trimite primele 5 caractere ale hashului către API-ul haveibeenpwned.com, pentru a obține lista tuturor hashurilor care încep cu acestea. Apoi verifică pe instanța Nextcloud dacă hashul parolei se află printre rezultate.",
     "Account password policies" : "Politici pentru parolele conturilor",
-    "Share password policies" : "Politici pentru parolele partajărilor"
+    "Share password policies" : "Politici pentru parolele partajărilor",
+    "Minimum password length" : "Lungimea minimă a parolei"
 },
 "nplurals=3; plural=(n==1?0:(((n%100>19)||((n%100==0)&&(n!=0)))?2:1));");

@@ -18,13 +18,13 @@ OC.L10N.register(
     "Maximum login attempts" : "Sisäänkirjautumisyritysten enimmäismäärä",
     "Number of days until user password expires" : "Salasanan vanhenemisen aika päivissä",
     "Password expiration" : "Salasanan vanheneminen",
-    "Minimum password length" : "Salasanan vähimmäispituus",
     "Forbid common passwords" : "Kiellä yleisimmät salasanat",
     "Enforce upper and lower case characters" : "Pakota käyttämään isoja ja pieniä kirjaimia",
     "Enforce numeric characters" : "Pakota käyttämään numeroita",
     "Enforce special characters" : "Pakota käyttämään erikoismerkkejä",
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Tarkista salasanan vastaavuus haveibeenpwned.comin keräämiin vuotaneisiin salasanoihin",
     "Account password policies" : "Tilin salasanakäytännöt",
-    "Share password policies" : "Jaon salasanakäytännöt"
+    "Share password policies" : "Jaon salasanakäytännöt",
+    "Minimum password length" : "Salasanan vähimmäispituus"
 },
 "nplurals=2; plural=(n != 1);");

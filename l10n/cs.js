@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Skončení platnosti hesla",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Varování: zapnutí omezení délky platnosti hesla je v současnosti už považováno za bezpečnostní riziko a to hned několika bezpečnostními agenturami.",
     "Remove policy" : "Odebrat zásadu",
-    "Minimum password length" : "Minimální délka hesla",
     "Forbid common passwords" : "Zakázat běžná hesla",
     "Enforce upper and lower case characters" : "Vyžadovat VELKÁ a malá písmena",
     "Enforce numeric characters" : "Vyžadovat čísla",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Zkontrolovat heslo vůči seznamu prolomených hesel na haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Tato kontrola vytvoří otisk (hash) hesla a pošle prvních 5 znaků tohoto otisku na aplikační program. rozhraní (API) služby haveibeenpwned.com pro získání seznamu všech otisků, které začínají na tento. Pak zkontroluje na instanci Nextcloud, zda se ve výsledné sadě vyskytuje otisk daného hesla.",
     "Account password policies" : "Zásady ohledně hesel k účtům",
-    "Share password policies" : "Zásady ohledně hesel ke sdílením"
+    "Share password policies" : "Zásady ohledně hesel ke sdílením",
+    "Minimum password length" : "Minimální délka hesla"
 },
 "nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;");

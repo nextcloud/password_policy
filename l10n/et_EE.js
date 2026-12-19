@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Salasõna aegumine",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Hoiatus: salasõna aegumise lubamist peavad tänapäeval mitmed turvaasutused turvariskiks.",
     "Remove policy" : "Eemalda reegel",
-    "Minimum password length" : "Salasõna minimaalne pikkus",
     "Forbid common passwords" : "Keela laialtlevinud salasõnad",
     "Enforce upper and lower case characters" : "Eelda suur- ja väiketähede kasutamist",
     "Enforce numeric characters" : "Eelda numbrite kasutamist",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Kontrolli salasõna haveibeenpwned.com lekkinud salasõnade loendist",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "See kontroll arvutab salasõna räsi, saadab selle 5 esimest sümbolit haveibeenpwned.com API-le ja saab vastu nimekirja sama algusega räsidest. Seejärel kontrollitakse Nextcloudi serveris, kas salasõna räsi on tulemuste hulgas.",
     "Account password policies" : "Kasutajakonto reeglid salasõnadele",
-    "Share password policies" : "Jaga reegleid salasõnadele"
+    "Share password policies" : "Jaga reegleid salasõnadele",
+    "Minimum password length" : "Salasõna minimaalne pikkus"
 },
 "nplurals=2; plural=(n != 1);");

@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "密碼過期時間",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "警告：啟用密碼過期現在已被多家安全機構視為一種安全風險。",
     "Remove policy" : "移除政策",
-    "Minimum password length" : "密碼最小長度",
     "Forbid common passwords" : "禁止常用密碼",
     "Enforce upper and lower case characters" : "一定要各用一個大寫與小寫",
     "Enforce numeric characters" : "一定要用數字",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "將密碼送至 haveibeenpwned.com 以檢查該組密碼是否存在於外洩的資料集中",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "此項檢查僅使用用戶輸入的密碼之前五個字母，將前五個字母雜湊後傳送到 haveibeenpwned.com 的API以獲得所有由這五個字母開頭之密碼雜湊值清單，而此清單將被下載回 Nextcloud 進行完整比對：亦即 haveibeenpwned.com 只會獲得密碼前五字元的雜湊值，而非完整密碼。",
     "Account password policies" : "帳戶密碼政策",
-    "Share password policies" : "密碼分享政策"
+    "Share password policies" : "密碼分享政策",
+    "Minimum password length" : "密碼最小長度"
 },
 "nplurals=1; plural=0;");

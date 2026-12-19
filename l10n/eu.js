@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Pasahitzen iraungitzea",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Abisua: gaur egun, pasahitzak iraungitzea arriskutsua da segurtasun agentzientzat.",
     "Remove policy" : "Kendu gidalerroak",
-    "Minimum password length" : "Pasahitzaren gutxieneko luzera",
     "Forbid common passwords" : "Pasahitz ohikoenak debekatu",
     "Enforce upper and lower case characters" : "Behartu hizki xehe eta larriak erabiltzera",
     "Enforce numeric characters" : "Behartu karaktere numerikoak erabiltzera",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Pasahitzak haveibeenpwned.com zerbitzuan egiaztatu",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Egiaztapen honek pasahitzaren hash bat sortzen du eta lehenengo bost karaktereak haveibeenpwned.com zerbitzuaren APIra bidaltzen ditu, berdin hasten diren hashak jasotzeko. Ondoren Nextcloud instantzia barruan egiaztatzen du pasahitzaren hasha zerrenda horretan dagoen ala ez.",
     "Account password policies" : "Kontuen pasahitzen gidalerroak",
-    "Share password policies" : "Partekatu pasahitzen gidalerroak"
+    "Share password policies" : "Partekatu pasahitzen gidalerroak",
+    "Minimum password length" : "Pasahitzaren gutxieneko luzera"
 },
 "nplurals=2; plural=(n != 1);");

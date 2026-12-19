@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Λήξη συνθηματικού",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Προειδοποίηση: η ενεργοποίηση λήξης συνθηματικών θεωρείται σήμερα κίνδυνος ασφαλείας από αρκετές υπηρεσίες ασφαλείας.",
     "Remove policy" : "Αφαίρεση πολιτικής",
-    "Minimum password length" : "Ελάχιστο μήκος συνθηματικού",
     "Forbid common passwords" : "Απαγόρευση κοινών συνθηματικών",
     "Enforce upper and lower case characters" : "Υποχρεωτική χρήση κεφαλαίων και πεζών χαρακτήρων",
     "Enforce numeric characters" : "Υποχρεωτική χρήση αριθμητικών χαρακτήρων",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Έλεγχος συνθηματικού κατά της λίστας παραβιασμένων συνθηματικών από το haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Αυτός ο έλεγχος δημιουργεί ένα hash του συνθηματικού και στέλνει τους πρώτους 5 χαρακτήρες αυτού του hash στο API του haveibeenpwned.com για να ανακτήσει μια λίστα όλων των hashes που ξεκινούν με αυτούς. Έπειτα, ελέγχει στην εγκατάσταση Nextcloud εάν το hash του συνθηματικού βρίσκεται στο σύνολο αποτελεσμάτων.",
     "Account password policies" : "Πολιτικές συνθηματικών λογαριασμού",
-    "Share password policies" : "Πολιτικές συνθηματικών διαμοιρασμού"
+    "Share password policies" : "Πολιτικές συνθηματικών διαμοιρασμού",
+    "Minimum password length" : "Ελάχιστο μήκος συνθηματικού"
 },
 "nplurals=2; plural=(n != 1);");

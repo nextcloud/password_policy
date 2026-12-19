@@ -24,7 +24,6 @@ OC.L10N.register(
     "Password expiration" : "Kuisha kwa Nenosiri ",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Onyo: kuwezesha kuisha kwa nenosiri siku hizi kunachukuliwa kuwa hatari ya usalama na mashirika kadhaa ya usalama.",
     "Remove policy" : "Ondoa sera",
-    "Minimum password length" : "Urefu wa chini kabisa wa nenosiri",
     "Forbid common passwords" : "Kataza manenosiri ya kawaida",
     "Enforce upper and lower case characters" : "Tekeleza herufi kubwa na ndogo",
     "Enforce numeric characters" : "Tekeleza herufi za nambari",
@@ -32,6 +31,7 @@ OC.L10N.register(
     "Check password against the list of breached passwords from haveibeenpwned.com" : "Angalia nenosiri dhidi ya orodha ya manenosiri yaliyokiukwa kutoka kwa haveibeenpwned.com",
     "This check creates a hash of the password and sends the first 5 characters of this hash to the haveibeenpwned.com API to retrieve a list of all hashes that start with those. Then it checks on the Nextcloud instance if the password hash is in the result set." : "Cheki hiki huunda heshi ya nenosiri na kutuma herufi 5 za kwanza za heshi hii kwa API ya haveibeenpwned.com ili kupata orodha ya heshi zote zinazoanza na hizo. Kisha huangalia mfano wa Nextcloud ikiwa heshi ya nenosiri iko kwenye seti ya matokeo.",
     "Account password policies" : "Sera za nenosiri la akaunti",
-    "Share password policies" : "Shiriki sera za nenosiri"
+    "Share password policies" : "Shiriki sera za nenosiri",
+    "Minimum password length" : "Urefu wa chini kabisa wa nenosiri"
 },
 "nplurals=2; plural=(n != 1);");
