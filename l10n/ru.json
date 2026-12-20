@@ -22,6 +22,7 @@
     "Password expiration" : "Истечение срока действия пароля",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Внимание: ряд ведомств по информационной безопасности сейчас считает ограничение срока действия паролей угрозой безопасности.",
     "Remove policy" : "Удалить политику",
+    "Minimum password length (characters)" : "Минимальная длина пароля (в символах)",
     "Forbid common passwords" : "Запретить простые пароли",
     "Enforce upper and lower case characters" : "Должны присутствовать символы в разных регистрах",
     "Enforce numeric characters" : "Должны присутствовать цифры",

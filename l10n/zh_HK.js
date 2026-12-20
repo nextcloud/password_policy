@@ -24,6 +24,7 @@ OC.L10N.register(
     "Password expiration" : "密碼過期時間",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "警告：啟用密碼過期現在已被多家安全機構視為一種安全風險。",
     "Remove policy" : "移除政策",
+    "Minimum password length (characters)" : "最小密碼長度（字元）",
     "Forbid common passwords" : "禁止常用密碼",
     "Enforce upper and lower case characters" : "一定要各用一個大寫與小寫",
     "Enforce numeric characters" : "一定要用數字",
