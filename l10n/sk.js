@@ -24,6 +24,7 @@ OC.L10N.register(
     "Password expiration" : "Skončenie platnosti hesla",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Upozornenie: Povolenie vypršania platnosti hesla dnes viaceré bezpečnostné agentúry považujú za bezpečnostné riziko.",
     "Remove policy" : "Odstrániť zásadu",
+    "Minimum password length (characters)" : "Minimálna dĺžka hesla (počet znakov)",
     "Forbid common passwords" : "Zakázať bežne používané heslá",
     "Enforce upper and lower case characters" : "Vynútiť veľké a malé znaky",
     "Enforce numeric characters" : "Vyžadovať číslice",

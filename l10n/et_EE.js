@@ -24,6 +24,7 @@ OC.L10N.register(
     "Password expiration" : "Salasõna aegumine",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Hoiatus: salasõna aegumise lubamist peavad tänapäeval mitmed turvaasutused turvariskiks.",
     "Remove policy" : "Eemalda reegel",
+    "Minimum password length (characters)" : "Salasõna minimaalne pikkus (tähemärkides)",
     "Forbid common passwords" : "Keela laialtlevinud salasõnad",
     "Enforce upper and lower case characters" : "Eelda suur- ja väiketähede kasutamist",
     "Enforce numeric characters" : "Eelda numbrite kasutamist",

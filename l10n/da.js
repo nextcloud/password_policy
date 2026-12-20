@@ -24,6 +24,7 @@ OC.L10N.register(
     "Password expiration" : "Adgangskodeudløb",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Advarsel: aktivering af udløb af adgangskode betragtes i dag som en sikkerhedsrisiko af flere sikkerhedsbureauer.",
     "Remove policy" : "Fjern politik",
+    "Minimum password length (characters)" : "Mindste længde på adgangskoder (tegn)",
     "Forbid common passwords" : "Forbyd almindelige adgangskoder",
     "Enforce upper and lower case characters" : "Gennemtving små og store bogstaver",
     "Enforce numeric characters" : "Gennemtving tal",
