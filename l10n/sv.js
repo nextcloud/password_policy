@@ -24,6 +24,7 @@ OC.L10N.register(
     "Password expiration" : "Lösenordets giltighetstid",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Varning: Flera säkerhetsmyndigheter anser numera att tidsbegränsade lösenord medför en säkerhetsrisk.",
     "Remove policy" : "Ta bort regel",
+    "Minimum password length (characters)" : "Minsta lösenordslängd (tecken)",
     "Forbid common passwords" : "Förbjud de vanligaste lösenorden",
     "Enforce upper and lower case characters" : "Kräv både stora och små bokstäver",
     "Enforce numeric characters" : "Kräv siffror",
