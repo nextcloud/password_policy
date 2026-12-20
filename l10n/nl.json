@@ -22,6 +22,7 @@
     "Password expiration" : "Wachtwoordverloop",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Waarschuwing: het inschakelen van wachtwoordverloop wordt tegenwoordig door meerdere beveiligingsinstanties als een beveiligingsrisico gezien.",
     "Remove policy" : "Beleid verwijderen",
+    "Minimum password length (characters)" : "Minimale wachtwoordlengte (tekens)",
     "Forbid common passwords" : "Veelgebruikte wachtwoorden verbieden",
     "Enforce upper and lower case characters" : "Hoofdletters en kleine letters verplichten",
     "Enforce numeric characters" : "Cijfers verplichten",

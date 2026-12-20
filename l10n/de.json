@@ -22,6 +22,7 @@
     "Password expiration" : "Ablauf des Passworts",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Achtung: Die Aktivierung des Ablaufs von Passwörtern wird heutzutage von verschiedenen Sicherheitsbehörden als Sicherheitsrisiko betrachtet.",
     "Remove policy" : "Richtlinie entfernen",
+    "Minimum password length (characters)" : "Minimale Passwortlänge (Zeichen)",
     "Forbid common passwords" : "Häufig verwendete Passwörter verbieten",
     "Enforce upper and lower case characters" : "Groß- und Kleinbuchstaben erzwingen",
     "Enforce numeric characters" : "Zahlen erzwingen",

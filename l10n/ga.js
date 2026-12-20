@@ -24,6 +24,7 @@ OC.L10N.register(
     "Password expiration" : "Pasfhocal in éag",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Rabhadh: measann go leor gníomhaireachtaí slándála gur riosca slándála é ceadú dul in éag pasfhocail.",
     "Remove policy" : "Bain polasaí",
+    "Minimum password length (characters)" : "Íosfhad an phasfhocail (carachtair)",
     "Forbid common passwords" : "Cosc ar phasfhocail choitianta",
     "Enforce upper and lower case characters" : "Cuir carachtair cás uachtair agus cás íochtair i bhfeidhm",
     "Enforce numeric characters" : "Cuir carachtair uimhriúla i bhfeidhm",
