@@ -22,6 +22,7 @@
     "Password expiration" : "Expiration du mot de passe",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Attention: activer l'expiration du mot de passe est aujourd'hui considéré comme un risque de sécurité par plusieurs agences de sécurité.",
     "Remove policy" : "Supprimer la politique",
+    "Minimum password length (characters)" : "Longueur minimale du mot de passe (caractères)",
     "Forbid common passwords" : "Interdire les mots de passe courants",
     "Enforce upper and lower case characters" : "Imposer des caractères en majuscules et en minuscules",
     "Enforce numeric characters" : "Imposer des chiffres",
