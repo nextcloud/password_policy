@@ -24,6 +24,7 @@ OC.L10N.register(
     "Password expiration" : "إنتهاء صلاحية كلمة المرور",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "تحذير: يعتبر تمكين انتهاء صلاحية كلمة المرور في الوقت الحاضر بمثابة خطر أمني من قبل العديد من وكالات الأمن.",
     "Remove policy" : "إزالة السياسية",
+    "Minimum password length (characters)" : "الحد الأدنى لطول كلمة المرور (بالأحرف)",
     "Forbid common passwords" : "إمنع الكلمات الشائعة",
     "Enforce upper and lower case characters" : "إفرض استعمال الحروف الصغيرة و الكبيرة",
     "Enforce numeric characters" : "إفرض استعمال الخانات العددية",

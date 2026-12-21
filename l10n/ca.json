@@ -22,6 +22,7 @@
     "Password expiration" : "Caducitat de la contrasenya",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Avís: habilitar la caducitat de la contrasenya es considera avui dia un risc per a la seguretat per part de diverses agències de seguretat.",
     "Remove policy" : "Suprimeix la política",
+    "Minimum password length (characters)" : "Longitud mínima de la contrasenya (caràcters)",
     "Forbid common passwords" : "Prohibeix les contrasenyes freqüents",
     "Enforce upper and lower case characters" : "Força els caràcters en majúscula i minúscula",
     "Enforce numeric characters" : "Força els caràcters numèrics",
