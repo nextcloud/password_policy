@@ -22,6 +22,7 @@
     "Password expiration" : "Expiração da senha",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Aviso: habilitar a expiração de senha é atualmente considerado um risco de segurança por diversas agências de segurança.",
     "Remove policy" : "Remover política",
+    "Minimum password length (characters)" : "Comprimento mínimo da senha (caracteres)",
     "Forbid common passwords" : "Proibir senhas comuns",
     "Enforce upper and lower case characters" : "Forçar caracteres maiúsculos e minúsculos",
     "Enforce numeric characters" : "Forçar aplicar caracteres numéricos",
