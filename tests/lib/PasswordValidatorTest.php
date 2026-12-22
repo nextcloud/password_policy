@@ -13,9 +13,11 @@ use OCA\Password_Policy\Validator\CommonPasswordsValidator;
 use OCA\Password_Policy\Validator\HIBPValidator;
 use OCA\Password_Policy\Validator\IValidator;
 use OCA\Password_Policy\Validator\LengthValidator;
+use OCA\Password_Policy\Validator\LookupFailedException;
 use OCA\Password_Policy\Validator\NumericCharacterValidator;
 use OCA\Password_Policy\Validator\SpecialCharactersValidator;
 use OCA\Password_Policy\Validator\UpperCaseLoweCaseValidator;
+use OCP\HintException;
 use PHPUnit\Framework\MockObject\MockObject;
 use Psr\Container\ContainerExceptionInterface;
 use Psr\Container\ContainerInterface;
@@ -66,5 +68,48 @@ class PasswordValidatorTest extends TestCase {
 
 		$this->validator->validate('password');
 		$this->assertEmpty($validators);
+	}
+
+	public function testGetViolations(): void {
+		$failing = [
+			CommonPasswordsValidator::class => new HintException('common', 'common hint'),
+			HIBPValidator::class => new HintException('hibp', 'hibp hint'),
+		];
+
+		$this->container->method('get')
+			->willReturnCallback(function (string $class) use ($failing): IValidator {
+				$validator = $this->createMock(IValidator::class);
+				if (isset($failing[$class])) {
+					$validator->method('validate')->willThrowException($failing[$class]);
+				}
+				return $validator;
+			});
+
+		$this->assertSame($failing, $this->validator->getViolations('password'));
+
+		try {
+			$this->validator->validate('password');
+			$this->fail('Expected HintException');
+		} catch (HintException $e) {
+			$this->assertSame('common hibp', $e->getMessage());
+			$this->assertSame('common hint hibp hint', $e->getHint());
+		}
+	}
+
+	public function testLookupFailureOnlyFailsWhenRequested(): void {
+		$this->container->method('get')
+			->willReturnCallback(function (string $class): IValidator {
+				$validator = $this->createMock(IValidator::class);
+				if ($class === HIBPValidator::class) {
+					$validator->method('validate')->willThrowException(new LookupFailedException());
+				}
+				return $validator;
+			});
+
+		$this->validator->validate('password');
+		$this->assertSame([], $this->validator->getViolations('password'));
+
+		$this->expectException(LookupFailedException::class);
+		$this->validator->getViolations('password', null, true);
 	}
 }
