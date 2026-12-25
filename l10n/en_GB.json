@@ -22,6 +22,7 @@
     "Password expiration" : "Password expiration",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Warning: enabling password expiration is nowadays considered a security risk by several security agencies.",
     "Remove policy" : "Remove policy",
+    "Minimum password length (characters)" : "Minimum password length (characters)",
     "Forbid common passwords" : "Forbid common passwords",
     "Enforce upper and lower case characters" : "Enforce upper and lower case characters",
     "Enforce numeric characters" : "Enforce numeric characters",
