@@ -22,6 +22,7 @@
     "Password expiration" : "Pasahitzen iraungitzea",
     "Warning: enabling password expiration is nowadays considered a security risk by several security agencies." : "Abisua: gaur egun, pasahitzak iraungitzea arriskutsua da segurtasun agentzientzat.",
     "Remove policy" : "Kendu gidalerroak",
+    "Minimum password length (characters)" : "Pasahitzaren gutxieneko luzera (karaktere kopurua)",
     "Forbid common passwords" : "Pasahitz ohikoenak debekatu",
     "Enforce upper and lower case characters" : "Behartu hizki xehe eta larriak erabiltzera",
     "Enforce numeric characters" : "Behartu karaktere numerikoak erabiltzera",
