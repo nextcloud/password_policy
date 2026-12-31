@@ -15,6 +15,7 @@ interface IValidator {
 
 	/**
 	 * @throws HintException
+	 * @throws LookupFailedException if an external service needed for the check is unavailable
 	 */
 	public function validate(string $password, ?PasswordContext $context = null): void;
 }
