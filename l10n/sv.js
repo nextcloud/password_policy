@@ -2,7 +2,7 @@ OC.L10N.register(
     "password_policy",
     {
     "Password is expired, please use forgot password method to reset" : "Lösenordet har gått ut. Använd funktionen ”Glömt lösenordet?” för att återställa det.",
-    "Password must not have been used recently before." : "Lösenordet får inte vara ett som har använts nyligen.",
+    "Password must not have been used recently before." : "Du får inte använda ett lösenord som du har använt nyligen.",
     "Password is among the 1,000,000 most common ones. Please make it unique." : "Lösenordet är ett av de 1 000 000 vanligaste. Välj ett unikt lösenord.",
     "Password is present in compromised password list. Please choose a different password." : "Lösenordet finns i en lista över läckta lösenord. Välj ett annat lösenord.",
     "Password needs to be at least %s characters long." : "Lösenordet måste vara minst %s tecken långt.",
